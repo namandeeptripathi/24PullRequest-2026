@@ -22,6 +22,14 @@ A public engineering portfolio documenting my **December 2026 24 Pull Requests**
 
 ---
 
+## Official 24 Pull Requests Profile
+
+![My 24 Pull Requests 2026 profile](assets/24pullrequests-2026-profile.png)
+
+*Snapshot of my official 24 Pull Requests profile during the December 2026 challenge. For the curated 24-PR scope and verified status breakdown used throughout this portfolio, see [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) and [`STATISTICS.md`](STATISTICS.md).*
+
+---
+
 ## Verified Progress & Statistics
 
 | Metric | Value | Notes |
